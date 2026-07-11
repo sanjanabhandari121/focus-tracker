@@ -8,8 +8,6 @@
 # production
 /build
 
-# convex
-/convex/_generated
 
 # env
 .env.local
